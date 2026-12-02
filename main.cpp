@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void sort_small() {
     int values[4] = {9, 3, 7, 1};
     for (int i = 0; i < 4; ++i) {
@@ -34,19 +28,16 @@ void cube_value() {
 }
 
 extern "C" int gentle_maple();
-extern "C" void swift_bridge();
-extern "C" void swift_delta();
-extern "C" void lucid_thicket();
-extern "C" void placid_crescent();
+extern "C" void golden_prism();
+extern "C" void radiant_haven();
+extern "C" void lunar_orbit();
 
 int main() {
-    half_value();
     sort_small();
     midpoint_value();
     cube_value();
-    swift_bridge();
-    swift_delta();
-    lucid_thicket();
-    placid_crescent();
+    golden_prism();
+    radiant_haven();
+    lunar_orbit();
     return gentle_maple();
 }
