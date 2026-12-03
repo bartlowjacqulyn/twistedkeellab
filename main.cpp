@@ -27,17 +27,35 @@ void cube_value() {
     (void)cube;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int gentle_maple();
-extern "C" void golden_prism();
-extern "C" void radiant_haven();
-extern "C" void lunar_orbit();
+extern "C" void silver_bridge();
+extern "C" void placid_quartz();
+extern "C" void brisk_prism();
+extern "C" void swift_meadow();
 
 int main() {
     sort_small();
     midpoint_value();
     cube_value();
-    golden_prism();
-    radiant_haven();
-    lunar_orbit();
+    half_value();
+    alternate_sum();
+    silver_bridge();
+    placid_quartz();
+    brisk_prism();
+    swift_meadow();
     return gentle_maple();
 }
