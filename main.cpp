@@ -63,11 +63,23 @@ void swap_values() {
     (void)b;
 }
 
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int gentle_maple();
-extern "C" void eager_meadow();
-extern "C" void silver_kite();
-extern "C" void hidden_compass();
-extern "C" void bright_compass();
+extern "C" void golden_fjord();
+extern "C" void mellow_signal();
+extern "C" void brisk_delta();
+extern "C" void sable_orbit();
 
 int main() {
     sort_small();
@@ -78,9 +90,11 @@ int main() {
     reverse_text();
     mod_cycle();
     swap_values();
-    eager_meadow();
-    silver_kite();
-    hidden_compass();
-    bright_compass();
+    square_value();
+    shift_right();
+    golden_fjord();
+    mellow_signal();
+    brisk_delta();
+    sable_orbit();
     return gentle_maple();
 }
