@@ -48,10 +48,26 @@ void reverse_text() {
     (void)rev;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int gentle_maple();
-extern "C" void noble_prism();
-extern "C" void mellow_crescent();
-extern "C" void gentle_meadow();
+extern "C" void eager_meadow();
+extern "C" void silver_kite();
+extern "C" void hidden_compass();
+extern "C" void bright_compass();
 
 int main() {
     sort_small();
@@ -60,8 +76,11 @@ int main() {
     alternate_sum();
     half_value();
     reverse_text();
-    noble_prism();
-    mellow_crescent();
-    gentle_meadow();
+    mod_cycle();
+    swap_values();
+    eager_meadow();
+    silver_kite();
+    hidden_compass();
+    bright_compass();
     return gentle_maple();
 }
