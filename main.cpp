@@ -27,12 +27,6 @@ void cube_value() {
     (void)cube;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -42,20 +36,15 @@ void alternate_sum() {
 }
 
 extern "C" int gentle_maple();
-extern "C" void silver_bridge();
-extern "C" void placid_quartz();
-extern "C" void brisk_prism();
-extern "C" void swift_meadow();
+extern "C" void frost_thicket();
+extern "C" void vivid_crescent();
 
 int main() {
     sort_small();
     midpoint_value();
     cube_value();
-    half_value();
     alternate_sum();
-    silver_bridge();
-    placid_quartz();
-    brisk_prism();
-    swift_meadow();
+    frost_thicket();
+    vivid_crescent();
     return gentle_maple();
 }
