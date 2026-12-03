@@ -35,16 +35,33 @@ void alternate_sum() {
     (void)acc;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int gentle_maple();
-extern "C" void frost_thicket();
-extern "C" void vivid_crescent();
+extern "C" void noble_prism();
+extern "C" void mellow_crescent();
+extern "C" void gentle_meadow();
 
 int main() {
     sort_small();
     midpoint_value();
     cube_value();
     alternate_sum();
-    frost_thicket();
-    vivid_crescent();
+    half_value();
+    reverse_text();
+    noble_prism();
+    mellow_crescent();
+    gentle_meadow();
     return gentle_maple();
 }
