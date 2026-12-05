@@ -69,17 +69,9 @@ void square_value() {
     (void)square;
 }
 
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
-}
-
 extern "C" int gentle_maple();
-extern "C" void golden_fjord();
-extern "C" void mellow_signal();
-extern "C" void brisk_delta();
-extern "C" void sable_orbit();
+extern "C" void verdant_lantern();
+extern "C" void calm_summit();
 
 int main() {
     sort_small();
@@ -91,10 +83,7 @@ int main() {
     mod_cycle();
     swap_values();
     square_value();
-    shift_right();
-    golden_fjord();
-    mellow_signal();
-    brisk_delta();
-    sable_orbit();
+    verdant_lantern();
+    calm_summit();
     return gentle_maple();
 }
