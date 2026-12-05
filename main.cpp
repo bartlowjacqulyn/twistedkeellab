@@ -69,9 +69,24 @@ void square_value() {
     (void)square;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
 extern "C" int gentle_maple();
-extern "C" void verdant_lantern();
-extern "C" void calm_summit();
+extern "C" void verdant_summit();
+extern "C" void amber_vale();
 
 int main() {
     sort_small();
@@ -83,7 +98,9 @@ int main() {
     mod_cycle();
     swap_values();
     square_value();
-    verdant_lantern();
-    calm_summit();
+    shift_right();
+    parity_count();
+    verdant_summit();
+    amber_vale();
     return gentle_maple();
 }
